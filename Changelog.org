@@ -7,7 +7,7 @@
 
 *Alpha v1.2:* Patched Cost Cloning Bug, Patched Laser Not Deleted Bug, Patched Laser Length Bug, Patched Game Over Bug, Patched Victory Bug, Now Displays 1 Second instead of 1 Seconds, Increased Gunner Upgrade Cost, Increased Beamer Upgrade Cost, Reduced Raider Boss Health, Fixed Upgrade UI Glitching Bug
 
-*Alpha v1.2.1 /Hotfix/:* Patched UpgradeCostDigitNotDisplaying Bug
+*Alpha v1.2.1 Hotfix:* Patched UpgradeCostDigitNotDisplaying Bug
 
 *Alpha v1.2.2:* Increased Beamer Upgrade Cost.
 
@@ -21,9 +21,9 @@
 
 *Alpha v2.3:* Patched Upgrade Menu Showing when Dragging Tower Bug, Added Placement Limits, Added Fluid Animations when Dragging Towers, Added Background Music, Added Hotkey Shortcuts, Changed Shop Panel, Added Numbers to Shop Panel, Fixed Health Bar Bug when Current Health > Max Health, Changed Mouse Icons, Added Range Fluid Animations, Max Range Now has Thinner Borders, Beams Now Don't Change Colour, Beams Now Changes Lightness More, Changed Path Slightly, Modified Gunner Icon, Slimmed Down Code, Timer Now Uses Lists instead of Code, Changed Max Range Colours, Patched Multiple Towers Being Dragged At The Same Time Bug, Patched Multiple Towers Being Placed With Hotkeys, Patched Beam Not Appearing, Fixed Reaper Animation, Patched Tower Base Collider Glitching, Fixed Beam Clones Being Created Infinitely, Timer Now Displays Minute:Second, Made Several UI Text Bolder, Increased UI Contrast, Added Error UI Animation, Added Hover UI, Changed Max Range Colours.
 
-*Alpha v2.3.1 /Hotfix/:* Fixed Stun Effect Sprite Not Being Removed, Fixed Background Music Stopping When Beamer Attacks, Fixed Ask For Mode When On Last Wave, Patched Beam Being Stuck Bug, Patched Beam Stacking Bug (When Beamer Selected With Hotkey and Placed After Beamer Selected With Hotkey), Patched Beamer Stacking Bug (When Beamer Selected With Hotkey and Placed After Any Other Tower)
+*Alpha v2.3.1 Hotfix:* Fixed Stun Effect Sprite Not Being Removed, Fixed Background Music Stopping When Beamer Attacks, Fixed Ask For Mode When On Last Wave, Patched Beam Being Stuck Bug, Patched Beam Stacking Bug (When Beamer Selected With Hotkey and Placed After Beamer Selected With Hotkey), Patched Beamer Stacking Bug (When Beamer Selected With Hotkey and Placed After Any Other Tower)
 
-*Alpha v2.3.2 /Hotfix/:* Reduced Firerate Bug, Revamped Beamer Code, Revamped Accurate Time Measuring System, Changed Beamer's Sound Effect, Crystals Now Appear for the Accurate Amount of Time.
+*Alpha v2.3.2 Hotfix:* Reduced Firerate Bug, Revamped Beamer Code, Revamped Accurate Time Measuring System, Changed Beamer's Sound Effect, Crystals Now Appear for the Accurate Amount of Time.
 
 *Alpha v2.3.3:* Changed UI Fonts, Changed Pirate Level-0 UI, Sprites Now Properly Hide, Significantly Reduced the number of Clones, Introduced Dynamic Cloning to Upgrade Costs, Introduced Dynamic Cloning to Cash, Introduced Dynamic Cloning to Wave Number, Patched Tower Unable to be Bought, Patched Game Over Screen not Showing, Changed Range Sprite, Patched Various Bugs.
 
@@ -35,7 +35,7 @@
 
 *Alpha v2.5.1:* Revamped Hover, Revamped Range, Patched No Hover GUI Bug, New Thumbnail, New Tower Coming Soon, Removed Crystal Death Effect(Due to Lag Reasons, temporary)
 
-*Alpha v2.5.2 /Hotfix/:* Patched Mouse Cursor GUI not hiding bug
+*Alpha v2.5.2 Hotfix:* Patched Mouse Cursor GUI not hiding bug
 
-*Alpha v2.5.3 /Hotfix/:* Patched Mouse Level Not in Sync Bug, Patched Mouse Level Disappearing Bug, Patched Mouse Appearing from Random Places Bug, Patched Upgrade Button Glitchiness Bug, Implemented Turbo Mode Compatibility (BETA), Reduced Tower Hover Size, Increased Tower Hover Visibility, Patched Various Other Bugs
+*Alpha v2.5.3 Hotfix:* Patched Mouse Level Not in Sync Bug, Patched Mouse Level Disappearing Bug, Patched Mouse Appearing from Random Places Bug, Patched Upgrade Button Glitchiness Bug, Implemented Turbo Mode Compatibility (BETA), Reduced Tower Hover Size, Increased Tower Hover Visibility, Patched Various Other Bugs
 
