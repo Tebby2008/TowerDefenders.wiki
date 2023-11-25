@@ -39,3 +39,4 @@
 
 *Alpha v2.5.3 Hotfix:* Patched Mouse Level Not in Sync Bug, Patched Mouse Level Disappearing Bug, Patched Mouse Appearing from Random Places Bug, Patched Upgrade Button Glitchiness Bug, Implemented Turbo Mode Compatibility (BETA), Reduced Tower Hover Size, Increased Tower Hover Visibility, Patched Various Other Bugs
 
+*Alpha v2.6.0:* Rebalanced Beamer Tower [Increased Charge-Up Time, Reduced Max-Level Damage, Replaced Max-Time with Max-Damage, Increased Max-Damage on Lvl. 0-2, Reduced Max-Damage on Lvl. 3-5, Revamped Beam Animation, Added Separate Pierce Damage (Different from main), Increased Rest Time on all Levels, Now targets only 1 Enemy before switching, Added Max-Damage Indicator on Hover, Now treated as a separate Sprite, Decreased Pierce Range, Moved Hidden Detection from Lvl. 1 to Lvl. 2], Added Hotkey for Upgrade [E], Fixed Beamer Skipping Charge Bug, Changed Tower Hover to be Smaller, Changed Buy Tower UI to be Smaller
