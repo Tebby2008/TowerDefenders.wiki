@@ -1,5 +1,5 @@
 * Changelog
-*** Current Ver: Alpha v2.7.0
+*** Current Ver: Alpha v2.7.1
 
 *Alpha v1.0:* Added Raider Mode, Added Beamer, Pirate, Farm, Agent, and Gunner
 
@@ -42,3 +42,5 @@
 *Alpha v2.6.0:* Rebalanced Beamer Tower [Increased Charge-Up Time, Reduced Max-Level Damage, Replaced Max-Time with Max-Damage, Increased Max-Damage on Lvl. 0-2, Reduced Max-Damage on Lvl. 3-5, Revamped Beam Animation, Added Separate Pierce Damage (Different from main), Increased Rest Time on all Levels, Now targets only 1 Enemy before switching, Added Max-Damage Indicator on Hover, Now treated as a separate Sprite, Decreased Pierce Range, Moved Hidden Detection from Lvl. 1 to Lvl. 2], Added Hotkey for Upgrade [E], Fixed Beamer Skipping Charge Bug, Changed Tower Hover to be Smaller, Changed Buy Tower UI to be Smaller
 
 *Alpha v2.7.0:* Improved Overall Performance in Editor, Reduced Code Usage by 1000, Enemies Now Spawn with Lists instead of Code, Fixed Various Other Bugs, Changed Range to be less Confusing
+
+*Alpha v2.7.1:* Fixed Enemy Turn on Bookstore Map, Revamped Enemy Turn Code (For slow Enemies)
