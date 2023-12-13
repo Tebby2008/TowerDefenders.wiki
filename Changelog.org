@@ -1,5 +1,5 @@
 * Changelog
-*** Current Ver: Alpha v2.7.1
+*** Current Ver: Alpha v2.7.2
 
 *Alpha v1.0:* Added Raider Mode, Added Beamer, Pirate, Farm, Agent, and Gunner
 
@@ -44,3 +44,5 @@
 *Alpha v2.7.0:* Improved Overall Performance in Editor, Reduced Code Usage by 1000, Enemies Now Spawn with Lists instead of Code, Fixed Various Other Bugs, Changed Range to be less Confusing
 
 *Alpha v2.7.1:* Fixed Enemy Turn on Bookstore Map, Revamped Enemy Turn Code (For slow Enemies)
+
+*Alpha v2.7.2:* Fixed Game Lag due to Beamer (Note that you will still lag if you have a slow computer or minimising/maximising due to Scratch restrictions), Revamped Mouse Hover UI, Timer UI now displays time ACCURATELY (Lag will NO LONGER affect timer), Removed Timer Enlarging, Added Winter Wave UI, Fixed Various Other Bugs
