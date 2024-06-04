@@ -1,5 +1,5 @@
 * Changelog
-*** Current Ver: Alpha v3.0
+*** Current Ver: Alpha v4.0
 
 *Alpha v1.0:* Added Raider Mode, Added Beamer, Pirate, Farm, Agent, and Gunner
 
