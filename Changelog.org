@@ -1,5 +1,5 @@
 * Changelog
-*** Current Ver: Alpha v4.1.0
+*** Current Ver: Alpha v4.1.1
 
 *Alpha v1.0:* Added Raider Mode, Added Beamer, Pirate, Farm, Agent, and Gunner
 
@@ -56,3 +56,5 @@
 *Alpha v4.0.1:* "Wave" sprite now uses the correct texture, Default Mapped changed to Beach, Fixed Various Bugs
 
 *Alpha v4.1.0:* Added new "Mortar" tower, Added Splash Damage Towers, Added Splash Damage, Added Lasers, Fixed Tower Special Value Bug, Patched Mortar Center Bug, Increased Sniper Collider Size, Decreased Sniper Damage, Decreased Sniper Range
+
+*Alpha v4.1.1:* Patched Sniper not shooting Bug, Fixed Sniper Aiming System, Fixed Mortar Shooting Sound, Fixed Sniper Shooting Sound, Fixed Various Other Bugs
