@@ -1,5 +1,5 @@
 * Changelog
-*** Current Ver: Alpha v4.0.1
+*** Current Ver: Alpha v4.1.0
 
 *Alpha v1.0:* Added Raider Mode, Added Beamer, Pirate, Farm, Agent, and Gunner
 
@@ -54,3 +54,5 @@
 *Alpha v4.0:* Patched Camp Tower Limit Bug, Patched Camp Sell Bug, Patched Camp Glitchy Range Bug, Added New "Stained" Map, Added New Sniper Tower, Added "Dark" Sprite (Visually Extra Hard), Added Darkness Visual Effect, Added Cliffs, Added Cliff Placement, Added Cliff Tower Type, Tower Icons now say Maximum Placement #, Added New Screen, Fixed Layering Issues with Error Messages and Base Health UI, Added New Shooting Sound Effect, Fixed Bugs with Camp, Fixed Various Other Bugs
 
 *Alpha v4.0.1:* "Wave" sprite now uses the correct texture, Default Mapped changed to Beach, Fixed Various Bugs
+
+*Alpha v4.1.0:* Added new "Mortar" tower, Added Splash Damage Towers, Added Splash Damage, Added Lasers, Fixed Tower Special Value Bug, Patched Mortar Center Bug, Increased Sniper Collider Size, Decreased Sniper Damage, Decreased Sniper Range
