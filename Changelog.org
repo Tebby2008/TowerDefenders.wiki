@@ -1,5 +1,5 @@
 * Changelog
-*** Current Ver: Alpha v4.0
+*** Current Ver: Alpha v4.0.1
 
 *Alpha v1.0:* Added Raider Mode, Added Beamer, Pirate, Farm, Agent, and Gunner
 
@@ -52,3 +52,5 @@
 *Alpha v3.0:* Patched Tower Not Stunning Bug, Patched Level Mouse UI Bug, Added Mouse UI Support for Enemies, Added Hidden Icon, Added Boss Icon, Fixed Special Enemies going off track bug, Improved Upgrade UI Consistency, Now says Low --> High Firerate in Upgrade UI, Text Size has been made more consistent, Added Beach Map (x1.1 Map Scale), Added Support Tower Sprite, Added Camp Tower (Support), Added Range Buffs, Added Damage Buffs, Added Cost Reduction Buffs, Added Special Camp Range Sprite (Always Shown), Fixed Bugs involving Range Sprite, Improved Beamer Charge Visuals to be more Identifiable, Decreased Placement Barrier Sizes for Pirate, Decreased Placement Barrier Sizes for Beamer, Decreased Placement Barrier Sizes for Gunner, Decreased Placement Barrier Sizes for Agent, Decreased Placement Barrier Sizes for Farm, Increased Placement Barrier Sizes for Camp, Nerfed Camp Effect Range, Fixed Camp Buy/Sell Bugs, Sell Cost now Dynamically Adjusts with respect to Total Cost Affected by Cost Reduction %, Beamer Max Damage Does now no longer takes into account Damage Buffs, Changed Enemy Death Animation (Blood Animation OR Default, Able to be Changed via "BloodEffect?" Variable), Buffed Some Enemies' Health, "Mummies" are now called "Mummy", "Mummy" health decreased to 10,000, Added Larger Enemy Hitboxes, Fixed Various Other Bugs
 
 *Alpha v4.0:* Patched Camp Tower Limit Bug, Patched Camp Sell Bug, Patched Camp Glitchy Range Bug, Added New "Stained" Map, Added New Sniper Tower, Added "Dark" Sprite (Visually Extra Hard), Added Darkness Visual Effect, Added Cliffs, Added Cliff Placement, Added Cliff Tower Type, Tower Icons now say Maximum Placement #, Added New Screen, Fixed Layering Issues with Error Messages and Base Health UI, Added New Shooting Sound Effect, Fixed Bugs with Camp, Fixed Various Other Bugs
+
+*Alpha v4.0.1:* "Wave" sprite now uses the correct texture, Default Mapped changed to Beach, Fixed Various Bugs
