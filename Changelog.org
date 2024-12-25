@@ -1,5 +1,5 @@
 * Changelog
-*** Current Ver: Beta v5.1.0
+*** Current Ver: Beta v6.0
 
 *Alpha v1.0:* Added Raider Mode, Added Beamer, Pirate, Farm, Agent, and Gunner
 
@@ -66,3 +66,5 @@
 *Beta v5.0.2:* Optimized game variables using "RoundProperties" List, Fixed Tower Attack Program (towers no longer target the same enemy after enemy has died), Fixed Mortar Tower Description, Updated Crystal Enemy-type death sound, Decreased Beamer pierce damage (Lvl-3, 5 to 3; Lvl-5, 15 to 8), Towers can now be sold for full price at the start of each game, Added Sell% attribute to rounds, Added Cash Reward for Farm tower description
 
 *Beta v5.1.0:* Reduced # of clones per tower, Removed TowerBarrierVisual Sprite, Revamped Tower Barrier System, Reduced Tower Barrier Sizes for all towers, New Tower Indicators, Patched inaccurate timer bug, Revamped timer system, Added timer sound effects, Added timer animations, Changed Beach Map Scale from 1.1x to 1.05x, Added infinite time timing system
+
+*Beta v6.0:* Updated UI, New Garden Map, Updated Enemy Pathfinding system (more efficient), Updated Gunner firing animation, Added new Minigunner Tower, Updated Farm Animation, Fixed Pirate attacking dead enemy bug, Completed Deathly Mode, Updated Tower Upgrade UI, Added Tower Menu selection ordering, Increased max # of towers equipped to 6, Increased max. tower placement to 45, Fixed Tower Upgrade Cost cloning issue, Added wave clear bonus (10%), Changed Game Logo, Changed Game Thumbnail, Added "Skip Wave" Button, Added "Ready" Button, Removed "Start Next Wave" Button, Fixed Game Music Pitch bug, Updated Enemy Animation, Added Hidden Enemy Animation, Fixed various other bugs
